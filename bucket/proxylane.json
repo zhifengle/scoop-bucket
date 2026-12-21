@@ -1,0 +1,70 @@
+{
+    "version": "1.6.5",
+    "description": "Windows process-level transparent proxy without TUN or kernel drivers, supporting HTTPS/QUIC decryption, traffic recording, and replay.",
+    "homepage": "https://github.com/threatexpert/ProxyLane",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/threatexpert/ProxyLane/releases/download/v1.6.5/ProxyLane-1.6.5-Windows.zip",
+            "hash": "9f7b6948563d7c784d2e2c81511bf40b106e17e0a42e77e66bd684a8d6b0c133",
+            "bin": [
+                [
+                    "ProxyLane64.exe",
+                    "proxylane"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "ProxyLane64.exe",
+                    "ProxyLane"
+                ]
+            ]
+        },
+        "32bit": {
+            "url": "https://github.com/threatexpert/ProxyLane/releases/download/v1.6.5/ProxyLane-1.6.5-Windows.zip",
+            "hash": "9f7b6948563d7c784d2e2c81511bf40b106e17e0a42e77e66bd684a8d6b0c133",
+            "bin": [
+                [
+                    "ProxyLane.exe",
+                    "proxylane"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "ProxyLane.exe",
+                    "ProxyLane"
+                ]
+            ]
+        },
+        "arm64": {
+            "url": "https://github.com/threatexpert/ProxyLane/releases/download/v1.6.5/ProxyLane-1.6.5-Windows-ARM64.zip",
+            "hash": "9eb5ad2c0bef69d5b16a8a73eb33704b5030acf29438d460074ad3036d350fac",
+            "bin": [
+                [
+                    "ProxyLaneARM64.exe",
+                    "proxylane"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "ProxyLaneARM64.exe",
+                    "ProxyLane"
+                ]
+            ]
+        }
+    },
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/threatexpert/ProxyLane/releases/download/v$version/ProxyLane-$version-Windows.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/threatexpert/ProxyLane/releases/download/v$version/ProxyLane-$version-Windows.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/threatexpert/ProxyLane/releases/download/v$version/ProxyLane-$version-Windows-ARM64.zip"
+            }
+        }
+    }
+}
